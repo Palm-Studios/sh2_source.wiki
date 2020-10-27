@@ -44,12 +44,12 @@ struct Model
 
 These fields have the following meaning:
 
-| Field                     |
-| --------------------------|
-| id                        |
-| revision                  |
-| initial_matrices_offset   |
-| n_skeletons               |
+| Field                     | Description 
+| --------------------------| ----------- 
+| id                        | Magic Number. Always 0xFFFF0003
+| revision                  | Version number of this `.mdl`. 3 on PS2, 4 on PC
+| initial_matrices_offset   | Offset to the initi
+| n_skeletons               | Number of skeletons contained in this file
 | skeleton_structure_offset |
 | n_skeleton_pairs          |
 | skeleton_pairs_offset     |
