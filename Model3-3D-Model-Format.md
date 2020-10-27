@@ -50,10 +50,10 @@ These fields have the following meaning:
 | revision                  | Version number of this `.mdl`. 3 on PS2, 4 on PC
 | initial_matrices_offset   | Offset to the initi
 | n_skeletons               | Number of skeletons contained in this file
-| skeleton_structure_offset |
-| n_skeleton_pairs          |
-| skeleton_pairs_offset     |
-| default_pcms_offset       |
+| skeleton_structure_offset | Offset to the root `shSkeleton` structure
+| n_skeleton_pairs          | Number of skeletons pairs (???)
+| skeleton_pairs_offset     | Offset to the skeleton pairs
+| default_pcms_offset       | ?
 | n_vu1_parts               |
 | vu1_parts_offset          |
 | n_vu0_parts               |
@@ -71,9 +71,9 @@ These fields have the following meaning:
 | func_data_offset          |
 | hit_offset                |
 | box_offset                |
-| flag                      |
+| flag                      | No idea. Some kind of information related to model in game?
 | relative_matrices_offset  |
 | relative_transes_offset;  |
-| reserved_1c;              |
-| reserved_1d;              |
-| reserved_1e;              |
+| reserved_1c;              | Reserved for future use
+| reserved_1d;              | Reserved for future use
+| reserved_1e;              | Reserved for future use
