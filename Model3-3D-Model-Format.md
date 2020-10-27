@@ -43,3 +43,37 @@ struct Model
 ```
 
 These fields have the following meaning:
+
+| Field                     |
+| --------------------------|
+| id                        |
+| revision                  |
+| initial_matrices_offset   |
+| n_skeletons               |
+| skeleton_structure_offset |
+| n_skeleton_pairs          |
+| skeleton_pairs_offset     |
+| default_pcms_offset       |
+| n_vu1_parts               |
+| vu1_parts_offset          |
+| n_vu0_parts               |
+| vu0_parts_offset          |
+| n_texture_blocks          |
+| texture_blocks_offset     |
+| n_text_poses              |
+| text_poses_offset         |
+| text_pos_params_offset    |
+| n_cluster_nodes           |
+| cluster_nodes_offset      |
+| n_clusters                |
+| clusters_offset           |
+| n_func_data               |
+| func_data_offset          |
+| hit_offset                |
+| box_offset                |
+| flag                      |
+| relative_matrices_offset  |
+| relative_transes_offset;  |
+| reserved_1c;              |
+| reserved_1d;              |
+| reserved_1e;              |
