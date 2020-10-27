@@ -54,14 +54,14 @@ These fields have the following meaning:
 | n_skeleton_pairs          | Number of skeletons pairs (???)
 | skeleton_pairs_offset     | Offset to the skeleton pairs
 | default_pcms_offset       | ?
-| n_vu1_parts               |
-| vu1_parts_offset          |
-| n_vu0_parts               |
-| vu0_parts_offset          |
-| n_texture_blocks          |
-| texture_blocks_offset     |
-| n_text_poses              |
-| text_poses_offset         |
+| n_vu1_parts               | Number of vertices for vertex set 1 (sent to VU1 on the PS2)
+| vu1_parts_offset          | Offset to VU1 vertex data
+| n_vu0_parts               | Number of vertices for vertex set 0 (sent to VU0 on the PS2)
+| vu0_parts_offset          | Offset to VU0 vertex data
+| n_texture_blocks          | Number of textures contained within this `.mdl`
+| texture_blocks_offset     | Offset to texture data
+| n_text_poses              | Pose data (???)
+| text_poses_offset         | Offset to pose data (???)
 | text_pos_params_offset    |
 | n_cluster_nodes           |
 | cluster_nodes_offset      |
@@ -69,10 +69,10 @@ These fields have the following meaning:
 | clusters_offset           |
 | n_func_data               |
 | func_data_offset          |
-| hit_offset                |
-| box_offset                |
+| hit_offset                | Offset to hitbox (combat hitbox?)
+| box_offset                | Offset to hitbox (movement hitbox?)
 | flag                      | No idea. Some kind of information related to model in game?
-| relative_matrices_offset  |
+| relative_matrices_offset  | 
 | relative_transes_offset;  |
 | reserved_1c;              | Reserved for future use
 | reserved_1d;              | Reserved for future use
