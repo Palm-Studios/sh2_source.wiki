@@ -1,6 +1,35 @@
 The `Model3` format (or so it is referred to in the source of SILENT HILL 2) is the model file format used throughout SILENT HILL 2 and 3. The file type is a binary format that contains data such as the skeleton, textures etcetera. Each file has the extension `.mdl`.
 
-The first block of data in the file is 96-bytes long, and stores information about the `.mdl` file itself.
+The first block of data is the Model's file header. It is described with the following struct:
+
+```cpp
+struct sh2gfw_Model_Header
+{
+	unsigned char fmt_id;
+	unsigned char padc[3];
+	unsigned int chara_id;
+	unsigned int texnum;
+	unsigned int toTexHead_offset;
+	unsigned int toClutsHead_offset;
+	unsigned int toModel_offset;
+	unsigned int pads[2];
+	void* pTexMAN[8];
+};
+```
+
+These fields have the following meaning:
+
+| Field                     | Description 
+| --------------------------| ----------- 
+| id                        | Format ID (no idea what this does yet!)
+| padc[3]                   | Pad bytes (always 0)
+| chara_id                  | Character ID number (used in engine to identify a character/`SubCharacter`)
+| texnum                    | Number of textures stored in this `.mdl` file
+| toTexHead_offset          | Offset to first texture (aka text block)
+| toClutsHead_offset        | Offset to cluster (animation?) data
+| toModel_offset            | Offset to model header
+| pads[2]                   | Padding words
+| void* pTexMAN[8]          | Data for texman(???)
 
 The next struct contains information about the model data itself:
 
