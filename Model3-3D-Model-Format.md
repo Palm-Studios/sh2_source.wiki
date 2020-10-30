@@ -151,7 +151,7 @@ struct Part
 
 | Field                      | Description 
 | ---------------------------| ----------- 
-| size                       | Magic Number. Always 0xFFFF0003
+| size                       | Size of the this packet, including header.
 | type                       |
 | packet_offset              |
 | packet_qwc                 |
