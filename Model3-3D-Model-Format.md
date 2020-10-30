@@ -16,6 +16,7 @@ struct sh2gfw_Model_Header
 	void* pTexMAN[8];
 };
 ```
+The offsets in this struct are _absolute_.
 
 These fields have the following meaning:
 
@@ -32,6 +33,7 @@ These fields have the following meaning:
 | void* pTexMAN[8]          | Data for texman(???)
 
 The next struct contains information about the model data itself:
+The offsets are _relative_ to the beginning of this structure.
 
 ```cpp
 struct Model
