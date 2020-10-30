@@ -2,6 +2,8 @@ The `Model3` format (or so it is referred to in the source of SILENT HILL 2) is 
 
 The first block of data is the Model's file header. It is described with the following struct:
 
+IMPORTANT NOTE! The following are revision 3 model structures. Revision 4 (the PC version) may have slightly different data (the `Part` structure, for example, is different)
+
 ```cpp
 struct sh2gfw_Model_Header
 {
