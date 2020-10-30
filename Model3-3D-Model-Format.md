@@ -85,7 +85,7 @@ These fields have the following meaning:
 | n_skeleton_pairs          | Number of skeletons pairs (???)
 | skeleton_pairs_offset     | Offset to the skeleton pairs
 | default_pcms_offset       | ?
-| n_vu1_parts               | Number of VU1 parts (sent to the [VU1](http://lukasz.dk/images/ps2_block_diagram.gif) on the PS2)
+| n_vu1_parts               | Number of VU1 parts (sent to the [VU1](http://lukasz.dk/playstation-2-programming/an-introduction-to-ps2dev/) on the PS2)
 | vu1_parts_offset          | Offset to beginning of VU1 part structures (see below)
 | n_vu0_parts               | Number of vertices for vertex set 0 (sent to VU0 on the PS2)
 | vu0_parts_offset          | Offset to VU0 vertex data
