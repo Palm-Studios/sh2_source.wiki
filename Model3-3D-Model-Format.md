@@ -108,3 +108,57 @@ These fields have the following meaning:
 | reserved_1c;              | Reserved for future use
 | reserved_1d;              | Reserved for future use
 | reserved_1e;              | Reserved for future use
+
+The next structure of interest is a `Part` header. This describes a packet of data that, on the PlayStation 2, would be sent to the VU0. The format of the actual data itself (which I assume is vertex data) is currently unknown as of now.
+
+The structure is as follows:
+
+``cpp
+struct Part
+{
+	unsigned int size;
+	unsigned int type;
+	unsigned int packet_offset;
+	unsigned int packet_qwc;
+	unsigned int xtop;
+	unsigned int n_cluster_data;
+	unsigned int cluster_data_offset;
+	unsigned int n_skeletons;
+	unsigned int skeletons_offset;
+	unsigned int n_skeleton_pairs;
+	unsigned int skeleton_pairs_offset;
+	unsigned int data_skeletons_offset;
+	unsigned int data_skeleton_pairs_offset;
+	unsigned int n_textures;
+	unsigned int text_pos_indices_offset;
+	unsigned int texture_params_offset;
+	unsigned char shading_type;
+	unsigned char specular_pos;
+	unsigned char equipment_id;
+	unsigned char hoge;
+	unsigned char backclip;
+	unsigned char envmap_param;
+	unsigned char reserved[2];
+	float phong_param_a;
+	float phong_param_b;
+	float blinn_param;
+	unsigned int padding[3];
+	float diffuse[4];
+	float ambient[4];
+	float specular[4];
+};
+```
+
+| Field                     | Description 
+| --------------------------| ----------- 
+| size                      | Magic Number. Always 0xFFFF0003
+| type
+|
+|
+|
+|
+|
+|
+|
+|
+|
