@@ -149,16 +149,35 @@ struct Part
 };
 ```
 
-| Field                     | Description 
-| --------------------------| ----------- 
-| size                      | Magic Number. Always 0xFFFF0003
-| type
-|
-|
-|
-|
-|
-|
-|
-|
-|
+| Field                      | Description 
+| ---------------------------| ----------- 
+| size                       | Magic Number. Always 0xFFFF0003
+| type                       |
+| packet_offset              |
+| packet_qwc                 |
+| xtop                       |
+| n_cluster_data             |
+| cluster_data_offset        |
+| n_skeletons                |
+| skeletons_offset           |
+| n_skeleton_pairs           |
+| skeleton_pairs_offset      |
+| data_skeletons_offset      |
+| data_skeleton_pairs_offset |
+| n_textures                 |
+| text_pos_indices_offset    |
+| texture_params_offset      |
+| shading_type               |
+| specular_pos               |
+| equipment_id               |
+| hoge                       |
+| backclip                   |
+| envmap_param               |
+| reserved[2]                |
+| phong_param_a              |
+| phong_param_b              |
+| blinn_param                |
+| padding[3]                 |
+| diffuse[4]                 |
+| ambient[4]                 |
+| specular[4]                |
