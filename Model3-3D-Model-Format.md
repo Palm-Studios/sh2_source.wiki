@@ -33,7 +33,6 @@ These fields have the following meaning:
 | void* pTexMAN[8]          | Data for texman(???)
 
 The next struct contains information about the model data itself:
-The offsets are _relative_ to the beginning of this structure.
 
 ```cpp
 struct Model
@@ -72,6 +71,7 @@ struct Model
 	unsigned int reserved_1f;
 };
 ```
+The offsets are _relative_ to the beginning of this structure.
 
 These fields have the following meaning:
 
