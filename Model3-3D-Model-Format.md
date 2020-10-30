@@ -87,8 +87,8 @@ These fields have the following meaning:
 | default_pcms_offset       | ?
 | n_vu1_parts               | Number of VU1 parts (sent to the [VU1](http://lukasz.dk/playstation-2-programming/an-introduction-to-ps2dev/) on the PS2)
 | vu1_parts_offset          | Offset to beginning of VU1 part structures (see below)
-| n_vu0_parts               | Number of vertices for vertex set 0 (sent to VU0 on the PS2)
-| vu0_parts_offset          | Offset to VU0 vertex data
+| n_vu0_parts               | Number of VU1 parts (sent to the [VU1](http://lukasz.dk/playstation-2-programming/an-introduction-to-ps2dev/) on the PS2)
+| vu0_parts_offset          | Offset to beginning of VU1 part structures (see below)
 | n_texture_blocks          | Number of textures contained within this `.mdl`
 | texture_blocks_offset     | Offset to texture data
 | n_text_poses              | Pose data (???)
