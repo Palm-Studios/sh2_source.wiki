@@ -23,7 +23,7 @@ These fields have the following meaning:
 | --------------------------| ----------- 
 | id                        | Format ID (no idea what this does yet!)
 | padc[3]                   | Pad bytes (always 0)
-| chara_id                  | Character ID number (used in engine to identify a character/`SubCharacter`)
+| chara_id                  | Character ID number (used in engine to identify a character/`SubCharacter`). This looks like it could also be a "type" to determine if it's a drama model or not.
 | texnum                    | Number of textures stored in this `.mdl` file
 | toTexHead_offset          | Offset to first texture (aka text block)
 | toClutsHead_offset        | Offset to cluster (animation?) data
