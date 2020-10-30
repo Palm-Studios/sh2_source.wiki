@@ -78,7 +78,7 @@ These fields have the following meaning:
 | id                        | Magic Number. Always 0xFFFF0003
 | revision                  | Version number of this `.mdl`. 3 on PS2, 4 on PC
 | initial_matrices_offset   | Offset to the initi
-| n_skeletons               | Number of skeletons contained in this file
+| n_skeletons               | Number of skeletons contained in this file. It is probably more appropriate to call this the number of bones.
 | skeleton_structure_offset | Offset to the root `shSkeleton` structure
 | n_skeleton_pairs          | Number of skeletons pairs (???)
 | skeleton_pairs_offset     | Offset to the skeleton pairs
