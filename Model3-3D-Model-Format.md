@@ -14,7 +14,8 @@ struct sh2gfw_Model_Header
 	unsigned int toTexHead_offset;
 	unsigned int toClutsHead_offset;
 	unsigned int toModel_offset;
-	unsigned int pads[2];
+        unsigned int toKg1_offset;
+	unsigned int pad;
 	void* pTexMAN[8];
 };
 ```
@@ -31,6 +32,7 @@ These fields have the following meaning:
 | toTexHead_offset          | Offset to first texture (aka text block)
 | toClutsHead_offset        | Offset to cluster (animation?) data
 | toModel_offset            | Offset to model header
+| toKg1_offset              | Offset to embedded KG1 data
 | pads[2]                   | Padding words
 | void* pTexMAN[8]          | Data for texman(???)
 
