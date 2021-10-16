@@ -7,7 +7,7 @@ IMPORTANT NOTE! The following are revision 3 model structures. Revision 4 (the P
 ```cpp
 struct sh2gfw_Model_Header
 {
-	unsigned char fmt_id;
+	unsigned char NoTextureID;
 	unsigned char padc[3];
 	unsigned int chara_id;
 	unsigned int texnum;
@@ -25,7 +25,7 @@ These fields have the following meaning:
 
 | Field                     | Description 
 | --------------------------| ----------- 
-| id                        | Format ID (no idea what this does yet!)
+| NoTextureID               | No Texture flag(??)
 | padc[3]                   | Pad bytes (always 0)
 | chara_id                  | Character ID number (used in engine to identify a character/`SubCharacter`). This looks like it could also be a "type" to determine if it's a drama model or not.
 | texnum                    | Number of textures stored in this `.mdl` file
